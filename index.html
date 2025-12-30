@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-neutral-900 flex items-center justify-center">
+
+<div class="w-full max-w-4xl h-[700px] bg-neutral-950 rounded-2xl shadow-2xl flex overflow-hidden border border-neutral-800">
+
+  <div class="w-80 border-r border-neutral-800 bg-neutral-950 flex flex-col">
+    <div class="px-5 py-4 border-b border-neutral-800">
+      <p class="text-white font-medium">Messages</p>
+    </div>
+
+    <div class="flex-1 overflow-y-auto">
+      <div class="px-5 py-3 flex items-center gap-3 hover:bg-neutral-900 cursor-pointer">
+        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-pink-500 to-orange-400 flex items-center justify-center text-white font-semibold">
+          S
+        </div>
+        <div>
+          <p class="text-sm text-white">sanjay.exe</p>
+          <p class="text-xs text-neutral-400">Active now</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="flex-1 flex flex-col">
+
+    <div class="flex items-center gap-4 px-6 py-4 border-b border-neutral-800 bg-neutral-950">
+      <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-pink-500 to-orange-400 flex items-center justify-center text-white font-semibold">
+        S
+      </div>
+      <div>
+        <p class="text-white text-sm font-medium">sanjay.exe</p>
+        <p class="text-xs text-neutral-400">🟢 online</p>
+      </div>
+    </div>
+
+    <div class="flex-1 px-10 py-6 space-y-4 overflow-y-auto bg-neutral-900">
+
+      <div class="flex">
+        <div class="bg-neutral-800 text-neutral-200 rounded-2xl px-4 py-2 text-sm max-w-md">
+          you free today?
+        </div>
+      </div>
+
+      <div class="flex justify-end">
+        <div class="bg-blue-600 text-white rounded-2xl px-4 py-2 text-sm max-w-md">
+          nope 😭, need to study for tomorrow's exam
+        </div>
+      </div>
+
+      <div class="flex">
+        <div class="bg-neutral-800 text-neutral-200 rounded-2xl px-4 py-2 text-sm max-w-md">
+          understandable. just thought I'll ask?
+        </div>
+      </div>
+
+      <div class="flex justify-end">
+        <div class="bg-blue-600 text-white rounded-2xl px-4 py-2 text-sm max-w-md">
+          I'll be free next weekend tho, my exams will be over!
+        </div>
+      </div>
+
+      <div class="flex">
+        <div class="bg-neutral-800 text-neutral-200 rounded-2xl px-4 py-2 text-sm max-w-md">
+          cool. then let's plan something next week
+        </div>
+      </div>
+
+      <div class="flex justify-end">
+        <div class="bg-blue-600 text-white rounded-2xl px-4 py-2 text-sm max-w-md">
+          😎😎
+        </div>
+      </div>
+
+    </div>
+
+    <div class="px-6 py-4 border-t border-neutral-800 bg-neutral-950 flex items-center gap-4">
+      <input
+        type="text"
+        placeholder="Message…"
+        class="flex-1 bg-neutral-800 text-sm text-neutral-200 rounded-full px-5 py-3 outline-none focus:ring-2 focus:ring-blue-500 placeholder-neutral-500"
+      />
+      <button class="text-blue-500 font-medium">
+        Send
+      </button>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
